@@ -1,0 +1,15 @@
+.btn-light {
+  background: #f6f8fb;
+  color: #111827;
+  border: 2px solid #e5e7eb;
+
+  &:hover { background: #edeef1; }
+}
+
+.btn-dark {
+  background: #111111;
+  color: #ffffff;
+  border: 1px solid #111111;
+
+  &:hover { background: #0b0b0b; }
+}
